@@ -1,7 +1,7 @@
 
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, LogOut, MessageSquare, FileText, BarChart2, Trello, Search, ZoomIn } from 'lucide-react';
+import { Menu, X, LogOut, MessageSquare, FileText, BarChart2, Trello, Search, ZoomIn, UserRound } from 'lucide-react';
 import NotificationDropdown from './NotificationDropdown';
 
 const TopNavbar = () => {
@@ -73,6 +73,17 @@ const TopNavbar = () => {
           )}
 
           <NotificationDropdown />
+
+          <Link
+            to="/profile"
+            className="relative flex items-center justify-center h-10 w-10 rounded-full overflow-hidden border-2 border-crm-light-gray hover:border-crm-red transition-all duration-200"
+          >
+            <img 
+              src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?w=150&h=150&auto=format&fit=crop&q=80" 
+              alt="User Profile" 
+              className="h-full w-full object-cover"
+            />
+          </Link>
 
           <Link
             to="/logout"

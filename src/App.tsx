@@ -13,6 +13,7 @@ import KPI from "./pages/KPI";
 import Zoom from "./pages/Zoom";
 import Logout from "./pages/Logout";
 import NotFound from "./pages/NotFound";
+import Profile from "./pages/Profile";
 
 const queryClient = new QueryClient();
 
@@ -30,6 +31,7 @@ const App = () => (
             <Route path="/reports" element={<Reports />} />
             <Route path="/kpi" element={<KPI />} />
             <Route path="/zoom" element={<Zoom />} />
+            <Route path="/profile" element={<Profile />} />
             <Route path="/logout" element={<Logout />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
